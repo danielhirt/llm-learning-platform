@@ -1,0 +1,19 @@
+# Local/generated planning companion files
+.superpowers/
+
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local OS/editor files
+*.log
+.DS_Store
+.idea/
+.vscode/
