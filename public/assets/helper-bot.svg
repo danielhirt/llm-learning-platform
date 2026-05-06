@@ -1,0 +1,16 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Friendly factory helper bot</title>
+  <desc id="desc">A chunky classroom robot with brass arms and a green screen face.</desc>
+  <rect width="320" height="320" rx="34" fill="#F6E7BB"/>
+  <path d="M92 116h136v112H92z" fill="#C85D35"/>
+  <path d="M112 136h96v54h-96z" fill="#213F46"/>
+  <path d="M128 152h18v18h-18zM174 152h18v18h-18z" fill="#93CFA7"/>
+  <path d="M136 204h48v12h-48z" fill="#F8D77C"/>
+  <path d="M140 80h40v36h-40z" fill="#50756D"/>
+  <path d="M156 54h8v34h-8z" fill="#213F46"/>
+  <path d="M144 44h32v20h-32z" fill="#E8B14D"/>
+  <path d="M64 142h28v72H64zM228 142h28v72h-28z" fill="#50756D"/>
+  <path d="M50 208h42v28H50zM228 208h42v28h-42z" fill="#E8B14D"/>
+  <path d="M116 228h28v44h-28zM176 228h28v44h-28z" fill="#213F46"/>
+  <path d="M104 272h52v20h-52zM164 272h52v20h-52z" fill="#8F5838"/>
+</svg>

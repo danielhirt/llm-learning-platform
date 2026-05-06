@@ -6,6 +6,7 @@ node_modules/
 dist/
 coverage/
 .vite/
+.playwright-cli/
 
 # Environment and secrets
 .env

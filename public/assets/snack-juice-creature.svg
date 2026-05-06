@@ -1,0 +1,13 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+  <title id="title">Juice box snack creature</title>
+  <desc id="desc">A pixel orange juice box creature with straw, face, label, and feet.</desc>
+  <path d="M46 4h8v8h-8zM38 12h8v8h-8z" fill="#213F46"/>
+  <path d="M18 12h34v8H18z" fill="#FCF1CE"/>
+  <path d="M14 20h44v40H14z" fill="#E8B14D"/>
+  <path d="M20 28h32v20H20z" fill="#F5D283"/>
+  <path d="M24 34h8v8h-8zM40 34h8v8h-8z" fill="#213F46"/>
+  <path d="M28 38h4v4h-4zM44 38h4v4h-4z" fill="#FCF1CE"/>
+  <path d="M30 48h14v4H30z" fill="#C85D35"/>
+  <path d="M18 60h12v8H18zM44 60h12v8H44z" fill="#8F5838"/>
+  <path d="M8 32h6v14H8zM58 32h6v14h-6z" fill="#C85D35"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="96" height="80" viewBox="0 0 96 80" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+  <title id="title">Pixel agent creature</title>
+  <desc id="desc">A small red-orange agent creature with antennae, green eyes, legs, and a wrench tail.</desc>
+  <path d="M32 8h8v8h-8zM56 8h8v8h-8z" fill="#213F46"/>
+  <path d="M24 16h48v8H24z" fill="#E8B14D"/>
+  <path d="M16 24h64v8H16zM8 32h80v24H8zM16 56h64v8H16z" fill="#C85D35"/>
+  <path d="M0 40h8v8H0zM88 40h8v8h-8z" fill="#E8B14D"/>
+  <path d="M24 32h48v24H24z" fill="#50756D"/>
+  <path d="M32 40h12v12H32zM52 40h12v12H52z" fill="#93CFA7"/>
+  <path d="M36 44h4v4h-4zM56 44h4v4h-4z" fill="#213F46"/>
+  <path d="M40 56h16v8H40z" fill="#213F46"/>
+  <path d="M20 64h12v8H20zM64 64h12v8H64z" fill="#8F5838"/>
+  <path d="M76 56h8v8h-8zM84 48h8v8h-8z" fill="#E8B14D"/>
+</svg>

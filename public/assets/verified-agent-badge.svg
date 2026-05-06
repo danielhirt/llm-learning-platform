@@ -1,0 +1,22 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Verified Agent Builder badge</title>
+  <desc id="desc">Pixel-art style badge with a friendly robot, conveyor belt, and verification stamp.</desc>
+  <rect width="640" height="640" rx="48" fill="#F5D283"/>
+  <path d="M92 184h456v256H92z" fill="#50756D"/>
+  <path d="M124 216h392v184H124z" fill="#E8B14D"/>
+  <path d="M156 248h328v120H156z" fill="#213F46"/>
+  <path d="M184 280h64v56h-64zM288 280h64v56h-64zM392 280h64v56h-64z" fill="#FCF1CE"/>
+  <path d="M232 456h176v48H232z" fill="#213F46"/>
+  <path d="M264 408h112v80H264z" fill="#F7F0DC"/>
+  <path d="M248 344h144v96H248z" fill="#C85D35"/>
+  <path d="M280 368h24v24h-24zM336 368h24v24h-24z" fill="#213F46"/>
+  <path d="M292 412h56v16h-56z" fill="#213F46"/>
+  <path d="M220 196h200v28H220z" fill="#213F46"/>
+  <path d="M148 448h344v52H148z" fill="#8F5838"/>
+  <path d="M176 464h48v20h-48zM256 464h48v20h-48zM336 464h48v20h-48zM416 464h48v20h-48z" fill="#FCF1CE"/>
+  <path d="M428 112h84v84h-84z" fill="#FCF1CE"/>
+  <path d="M444 148l16 16 36-40 16 16-52 56-32-32 16-16z" fill="#50756D"/>
+  <path d="M92 184h32v256H92zM516 184h32v256h-32zM124 408h392v32H124z" fill="#213F46" opacity=".28"/>
+  <path d="M168 108h208v48H168z" fill="#C85D35"/>
+  <path d="M192 124h160v16H192z" fill="#FCF1CE"/>
+</svg>

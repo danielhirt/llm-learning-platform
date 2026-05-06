@@ -1,0 +1,12 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+  <title id="title">Apple snack creature</title>
+  <desc id="desc">A pixel red apple snack creature with leaf, eyes, cheeks, and tiny feet.</desc>
+  <path d="M32 4h8v12h-8z" fill="#8F5838"/>
+  <path d="M40 8h16v8H40zM48 16h8v8h-8z" fill="#50756D"/>
+  <path d="M20 16h32v8H20zM12 24h48v8H12zM8 32h56v20H8zM16 52h40v8H16z" fill="#C85D35"/>
+  <path d="M16 28h8v8h-8zM24 20h8v8h-8z" fill="#E67A4E"/>
+  <path d="M24 36h8v8h-8zM44 36h8v8h-8z" fill="#213F46"/>
+  <path d="M28 40h4v4h-4zM48 40h4v4h-4z" fill="#FCF1CE"/>
+  <path d="M34 48h8v4h-8z" fill="#213F46"/>
+  <path d="M20 60h12v8H20zM44 60h12v8H44z" fill="#8F5838"/>
+</svg>

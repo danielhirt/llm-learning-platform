@@ -1,0 +1,11 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+  <title id="title">Banana snack creature</title>
+  <desc id="desc">A curved pixel banana snack creature with face and tiny feet.</desc>
+  <path d="M52 8h8v12h-8z" fill="#8F5838"/>
+  <path d="M44 16h16v8H44zM36 24h24v8H36zM28 32h28v8H28zM20 40h28v8H20zM12 48h28v8H12z" fill="#E8B14D"/>
+  <path d="M40 24h12v8H40zM32 32h12v8H32zM24 40h12v8H24z" fill="#F5D283"/>
+  <path d="M12 56h16v8H12z" fill="#8F5838"/>
+  <path d="M32 36h6v6h-6zM46 32h6v6h-6z" fill="#213F46"/>
+  <path d="M36 48h8v4h-8z" fill="#213F46"/>
+  <path d="M24 58h10v8H24zM42 52h10v8H42z" fill="#8F5838"/>
+</svg>

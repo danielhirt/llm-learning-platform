@@ -1,0 +1,11 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+  <title id="title">Pretzel snack creature</title>
+  <desc id="desc">A pixel pretzel snack creature with loops, salt bits, face, and feet.</desc>
+  <path d="M18 16h14v8H18zM42 16h14v8H42z" fill="#8F5838"/>
+  <path d="M10 24h24v8H10zM38 24h24v8H38zM10 32h12v16H10zM50 32h12v16H50zM22 40h28v8H22zM18 48h12v8H18zM42 48h12v8H42z" fill="#8F5838"/>
+  <path d="M26 24h8v8h-8zM38 24h8v8h-8zM30 32h12v8H30z" fill="#FCF1CE"/>
+  <path d="M24 34h6v6h-6zM44 34h6v6h-6z" fill="#213F46"/>
+  <path d="M34 48h8v4h-8z" fill="#213F46"/>
+  <path d="M16 56h12v8H16zM46 56h12v8H46z" fill="#8F5838"/>
+  <path d="M18 28h4v4h-4zM50 28h4v4h-4zM34 20h4v4h-4z" fill="#F5D283"/>
+</svg>
